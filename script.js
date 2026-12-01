@@ -30,7 +30,11 @@
     .map((g, gi) => `<div class="skill-group reveal" style="--d:${gi * 100}ms"><h3>${esc(g.group)}</h3><div class="chips">${g.items.map((it, i) => `<span class="chip" style="--i:${i}">${esc(it)}</span>`).join("")}</div></div>`)
     .join("");
 
-  $("#cards").innerHTML = cv.projects
+  if (!cv.projects.length) {
+    $("#projects").remove();
+    $('.links a[href="#projects"]').remove();
+  }
+  if ($("#cards")) $("#cards").innerHTML = cv.projects
     .map((p, i) => {
       const tag = p.link ? "a" : "div";
       const attrs = p.link ? ` href="${esc(p.link)}" target="_blank" rel="noopener"` : "";
@@ -53,10 +57,11 @@
     .join("");
 
   /* ---------------- Timeline + tabs ---------------- */
+  $$(".tab").forEach((t) => { if (!(cv[t.dataset.tab] || []).length) t.remove(); });
   const timeline = $("#timeline");
   const renderTimeline = (key, animate) => {
     timeline.innerHTML = cv[key]
-      .map((e, i) => `<li class="tl-item" style="--i:${i}"><span class="tl-period">${esc(e.period)}</span><h3>${esc(e.title)}</h3><div class="tl-org">${esc(e.org)}</div><p>${esc(e.text)}</p></li>`)
+      .map((e, i) => `<li class="tl-item" style="--i:${i}"><span class="tl-period">${esc(e.period)}</span><h3>${esc(e.title)}</h3><div class="tl-org">${esc(e.org)}</div>${e.text ? `<p>${esc(e.text)}</p>` : ""}</li>`)
       .join("");
     timeline.classList.toggle("swap", animate);
     $$(".tl-item", timeline).forEach((el) => (animate ? el.classList.add("in") : io.observe(el)));

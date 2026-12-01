@@ -1,71 +1,58 @@
 // ------------------------------------------------------------
-//  Edit this file to update the site. Everything marked TODO is
-//  a placeholder waiting for your real details.
+//  Edit this file to update the site. Every section renders from
+//  the data below. An empty list hides its section.
 // ------------------------------------------------------------
 window.CV = {
   name: "Dar Ravina",
   initials: "DR",
-  roles: ["Software Engineer", "Problem Solver", "Builder"], // TODO: your real titles
+  roles: ["DevOps Engineer", "B.Sc. Software & Information Systems Engineering Student", "AWS Student Builder Group Leader"],
   summary:
-    "TODO: two sentences about who you are and what you do. Something like: I build thoughtful products end to end, from the first idea to the shipped feature.",
-  openToWork: true,
-  photo: "", // TODO: path to your photo, e.g. "assets/dar.jpg". Leave empty to show initials.
-  cvFile: "", // TODO: path to your CV PDF, e.g. "assets/dar-ravina-cv.pdf"
+    "DevOps Engineer at NGsoft, building cloud infrastructure on AWS and Kubernetes. Before that, five and a half years in the Israeli Intelligence Corps' Unit 9900, most recently as DevOps Team Lead.",
+  openToWork: false,
+  photo: "assets/dar.jpg", // Leave empty to show initials.
+  cvFile: "", // e.g. "assets/dar-ravina-cv.pdf". Leave empty to hide the button.
 
   about: [
-    "TODO: a paragraph about your background, what you studied and where you have worked.",
-    "TODO: a paragraph about what you are looking for next and what excites you.",
+    "I'm a DevOps engineer who likes turning infrastructure into code and slow, manual releases into reliable pipelines. Today I work at NGsoft on AWS and Kubernetes.",
+    "I started out in Unit 9900 of the Israeli Intelligence Corps as an IT technician and team lead, running networks on-site, and grew into leading the unit's DevOps team on Google Cloud. Alongside work I'm studying for a B.Sc. at Ben-Gurion University of the Negev and lead an AWS Student Builder Group.",
   ],
   focus: [
-    "TODO: focus area one",
-    "TODO: focus area two",
-    "TODO: focus area three",
-    "TODO: focus area four",
+    "Cloud infrastructure on AWS, GCP and Azure",
+    "Infrastructure as code with Terraform and Terragrunt",
+    "CI/CD pipelines with Jenkins",
+    "Kubernetes and configuration with Ansible",
   ],
   stats: [
-    { value: 3, suffix: "+", label: "Years experience" }, // TODO
-    { value: 10, suffix: "+", label: "Projects shipped" }, // TODO
-    { value: 2, suffix: "", label: "Languages spoken" }, // TODO
+    { value: 7, suffix: "+", label: "Years in tech" },
+    { value: 2, suffix: "", label: "Years leading a DevOps team" },
+    { value: 3, suffix: "", label: "Cloud platforms" },
   ],
 
   skills: [
-    { group: "Languages", items: ["JavaScript", "TypeScript", "Python", "Java"] }, // TODO
-    { group: "Frameworks", items: ["React", "Node.js", "Next.js"] }, // TODO
-    { group: "Tools", items: ["Git", "Docker", "Figma", "SQL"] }, // TODO
-    { group: "Spoken", items: ["Hebrew", "English"] }, // TODO
+    { group: "Software development", items: ["Python", "Java", "C", "C++", "Assembly", "SQL", "React"] },
+    { group: "DevOps", items: ["Terraform", "Terragrunt", "CI/CD", "Jenkins", "Ansible", "Kubernetes"] },
+    { group: "Cloud", items: ["AWS", "GCP", "Azure"] },
   ],
 
-  projects: [
-    {
-      title: "Project One", // TODO
-      description: "TODO: one or two sentences on what it does and why it matters.",
-      tags: ["React", "Node.js"],
-      link: "",
-    },
-    {
-      title: "Project Two",
-      description: "TODO: one or two sentences on what it does and why it matters.",
-      tags: ["Python", "Data"],
-      link: "",
-    },
-    {
-      title: "Project Three",
-      description: "TODO: one or two sentences on what it does and why it matters.",
-      tags: ["Java"],
-      link: "",
-    },
-  ],
+  // Add projects here to show the Projects section, e.g.
+  // { title: "My project", description: "What it does.", tags: ["Terraform"], link: "https://..." }
+  projects: [],
 
   experience: [
-    { title: "TODO: Role", org: "TODO: Company", period: "2024 – Present", text: "TODO: what you did and the impact." },
-    { title: "TODO: Role", org: "TODO: Company", period: "2022 – 2024", text: "TODO: what you did and the impact." },
+    { title: "DevOps Engineer", org: "NGsoft", period: "May 2025 – Present", text: "Building and running cloud infrastructure on AWS and Kubernetes." },
+    { title: "DevOps Team Lead", org: "Unit 9900, Israeli Intelligence Corps", period: "Jan 2023 – Jan 2025", text: "Led the DevOps team, managing projects on Google Cloud Platform." },
+    { title: "IT Technician & Team Lead", org: "Unit 9900, Israeli Intelligence Corps", period: "Aug 2019 – Dec 2022", text: "On-site IT and network administration, including network switches, and led the technician team." },
   ],
   education: [
-    { title: "TODO: Degree", org: "TODO: University", period: "2021 – 2025", text: "TODO: highlights, GPA, honours." },
+    { title: "B.Sc., Computer and Information Systems Security", org: "Ben-Gurion University of the Negev", period: "Oct 2025 – Present", text: "" },
+    { title: "Computer Engineering | International Diplomacy", org: "The Hebrew Reali School", period: "Jun 2016 – Jun 2019", text: "Java and Python." },
+  ],
+  volunteering: [
+    { title: "Student Builder Group Leader", org: "Amazon Web Services (AWS)", period: "Aug 2026 – Present", text: "Leading a student builder community. Awarded the AWS SBG Leader Badge by the AWS Community." },
   ],
 
   contact: {
-    email: "", // TODO: your public email
+    email: "darravina707@gmail.com",
     linkedin: "https://www.linkedin.com/in/dar-ravina/",
     github: "https://github.com/Dar-111001",
   },
