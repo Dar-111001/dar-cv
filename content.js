@@ -29,7 +29,7 @@ window.CV = {
   ],
 
   skills: [
-    { group: "Software development", items: ["Python", "Java", "C", "C++", "Assembly", "SQL", "React"] },
+    { group: "Software development", items: ["Python", "Java", "C", "C++", "SQL", "React"] },
     { group: "DevOps", items: ["Terraform", "Terragrunt", "CI/CD", "Jenkins", "Ansible", "Kubernetes"] },
     { group: "Cloud", items: ["AWS", "GCP", "Azure"] },
   ],
