@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dar Ravina</title>
+  <meta name="description" content="Dar Ravina — personal site and CV." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><span class="loader-text" id="loaderText"></span></div>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a href="#top" class="logo" id="logo"></a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-small magnetic">Let's talk</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-photo reveal" id="photo"></div>
+      <p class="eyebrow"><span class="typed" id="typed"></span><span class="caret">|</span></p>
+      <h1 class="split" id="heroName"></h1>
+      <p class="lead reveal" id="summary"></p>
+      <div class="hero-actions reveal">
+        <span class="badge" id="otw"><i></i>Open to work</span>
+        <a href="#contact" class="btn magnetic">Get in touch</a>
+        <a href="#" class="btn btn-ghost magnetic" id="cvBtn" download>Download CV</a>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <section id="about" class="section">
+      <p class="label reveal">About</p>
+      <h2 class="split">About me</h2>
+      <div class="about-grid">
+        <div class="reveal" id="aboutText"></div>
+        <ul class="focus" id="focus"></ul>
+      </div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section id="skills" class="section">
+      <p class="label reveal">Tech stack</p>
+      <h2 class="split">Tools I build with</h2>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+      <div class="skill-groups" id="skillGroups"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="label reveal">Featured projects</p>
+      <h2 class="split">Things I've built</h2>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section id="journey" class="section">
+      <p class="label reveal">Journey</p>
+      <h2 class="split">Experience &amp; Education</h2>
+      <div class="tabs reveal" role="tablist">
+        <button role="tab" class="tab active" data-tab="experience" aria-selected="true">Experience</button>
+        <button role="tab" class="tab" data-tab="education" aria-selected="false">Education</button>
+        <button role="tab" class="tab" data-tab="volunteering" aria-selected="false">Volunteering</button>
+        <span class="tab-ink"></span>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="label reveal">Contact</p>
+      <h2 class="split big">Let's build something</h2>
+      <div class="contact-links reveal" id="contactLinks"></div>
+      <form class="form reveal" id="form">
+        <label><input name="name" placeholder=" " required /><span>Name</span></label>
+        <label><input name="email" type="email" placeholder=" " required /><span>Email</span></label>
+        <label class="full"><textarea name="message" rows="4" placeholder=" " required></textarea><span>Message</span></label>
+        <button class="btn magnetic" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footName"></span>
+    <span>© <span id="year"></span></span>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
