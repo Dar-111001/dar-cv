@@ -1,5 +1,7 @@
 # Dar Ravina — personal site
 
+**Live site: https://dar-111001.github.io/dar-cv/**
+
 An animated, single-page CV. Plain HTML, CSS and JavaScript with no build step.
 
 ## Edit the content
