@@ -30,7 +30,7 @@ window.CV = {
 
   skills: [
     { group: "Software development", items: ["Python", "Java", "C", "C++", "SQL", "React"] },
-    { group: "DevOps", items: ["Terraform", "Terragrunt", "CI/CD", "Jenkins", "Ansible", "Kubernetes"] },
+    { group: "DevOps", items: ["Terraform", "Terragrunt", "CI/CD", "Jenkins", "Ansible", "Kubernetes", "Prometheus", "Grafana"] },
     { group: "Cloud", items: ["AWS", "GCP", "Azure"] },
   ],
 
@@ -39,12 +39,12 @@ window.CV = {
   projects: [],
 
   experience: [
-    { title: "DevOps Engineer", org: "NGsoft", period: "May 2025 – Present", text: "Building and running cloud infrastructure on AWS and Kubernetes." },
+    { title: "DevOps Engineer", org: "NGsoft", period: "May 2025 – Present", text: "Building and running cloud infrastructure on AWS and Kubernetes. Lowered production costs by 60% and built an extensive observability stack with Prometheus and Grafana." },
     { title: "DevOps Team Lead", org: "Unit 9900, Israeli Intelligence Corps", period: "Jan 2023 – Jan 2025", text: "Led the DevOps team, managing projects on Google Cloud Platform." },
     { title: "IT Technician & Team Lead", org: "Unit 9900, Israeli Intelligence Corps", period: "Aug 2019 – Dec 2022", text: "On-site IT and network administration, including network switches, and led the technician team." },
   ],
   education: [
-    { title: "B.Sc., Computer and Information Systems Security", org: "Ben-Gurion University of the Negev", period: "Oct 2025 – Present", text: "" },
+    { title: "B.Sc., Software and Information Systems Engineering", org: "Ben-Gurion University of the Negev", period: "Oct 2025 – Present", text: "" },
     { title: "Computer Engineering | International Diplomacy", org: "The Hebrew Reali School", period: "Jun 2016 – Jun 2019", text: "Java and Python." },
   ],
   volunteering: [
