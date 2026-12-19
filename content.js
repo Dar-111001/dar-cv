@@ -36,7 +36,14 @@ window.CV = {
 
   // Add projects here to show the Projects section, e.g.
   // { title: "My project", description: "What it does.", tags: ["Terraform"], link: "https://..." }
-  projects: [],
+  projects: [
+    {
+      title: "Pay Only for Real Users: A Scale-to-Almost-Zero Web App on AWS",
+      description: "My article on the AWS Builder Center: a web app that scales with real traffic and idles at a low, mostly fixed cost, with a database that pauses when unused.",
+      tags: ["AWS", "ECS Fargate", "Aurora Serverless v2", "CloudFront", "Article"],
+      link: "https://builder.aws.com/content/3M4X6DbIISR7tLp8mwOslKK2OwJ/pay-only-for-real-users-a-scale-to-almost-zero-web-app-on-aws",
+    },
+  ],
 
   experience: [
     { title: "DevOps Engineer", org: "NGsoft", period: "May 2025 – Present", text: "Building and running cloud infrastructure on AWS and Kubernetes. Lowered production costs by 60% and built an extensive observability stack with Prometheus and Grafana." },
